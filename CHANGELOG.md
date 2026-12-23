@@ -2,7 +2,7 @@
 
 All notable changes to `better-laravel` will be documented in this file.
 
-## v4.0.0 - Unreleased
+## v4.0.0 - 2026-12-23
 
 Version 3 was skipped so that every Laranex package shares the same major version.
 
